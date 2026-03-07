@@ -37,6 +37,7 @@ This repository documents my research and laboratory experience in the Microelec
 - Screen printing equipment
 
   ## Devices Studied
+  
 
 - Organic Field Effect Transistors (OFET)
 - Organic Electrochemical Transistors (OECT)
